@@ -1,0 +1,8 @@
+# Install PyTorch first (see README, step 1), then: pip install -r requirements.txt
+segmentation-models-pytorch>=0.5
+lightly>=1.5
+numpy
+scipy
+h5py
+pillow
+matplotlib
